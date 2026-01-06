@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy - Chalak Quiz</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; margin: 0; background:#f7f7f7; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 24px; }
+    .card { background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 22px; }
+    code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    .muted { color: #555; font-size: 0.95rem; }
+    a { color: #0b57d0; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="muted">
+        <strong>App:</strong> Chalak Quiz<br>
+        <strong>Last updated:</strong> 06 January 2026
+      </p>
+
+      <p>
+        This Privacy Policy explains how <strong>Chalak Quiz</strong> ("we", "our", or "the app") handles information when you use the app.
+      </p>
+
+      <h2>Information We Collect</h2>
+      <p>
+        <strong>We do not directly collect personally identifiable information</strong> such as your name, phone number, or email address through the app.
+      </p>
+
+      <h2>Third-Party Services (Ads)</h2>
+      <p>
+        The app displays advertisements using <strong>Google AdMob</strong>. AdMob is a third-party service and may collect data automatically for advertising,
+        analytics, and fraud prevention.
+      </p>
+
+      <p>AdMob may collect:</p>
+      <ul>
+        <li>Advertising ID (or a similar device identifier)</li>
+        <li>Device information (model, operating system version, language, etc.)</li>
+        <li>Approximate location (for example, country or region)</li>
+        <li>Ad interaction data (such as ad impressions and clicks)</li>
+      </ul>
+
+      <p>
+        This data is used to:
+      </p>
+      <ul>
+        <li>Serve and personalize ads</li>
+        <li>Measure ad performance</li>
+        <li>Detect and prevent fraud/abuse</li>
+      </ul>
+
+      <p>
+        We do not control how AdMob uses this data. Please review Google’s privacy policy:
+        <br>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a>
+      </p>
+
+      <h2>Data Sharing</h2>
+      <p>
+        We do not sell, trade, or rent your personal information. Any data collected by Google AdMob is processed according to Google’s policies.
+      </p>
+
+      <h2>Data Storage</h2>
+      <p>
+        The app may store quiz progress locally on your device (for example, the current question and score) so you can resume later.
+        This information stays on your device unless you uninstall the app or clear app data.
+      </p>
+
+      <h2>Children’s Privacy</h2>
+      <p>
+        Chalak Quiz is not intended for children under the age of 13. We do not knowingly collect personal information from children.
+        If you believe a child has provided personal information, please contact us and we will address the issue.
+      </p>
+
+      <h2>Your Choices</h2>
+      <ul>
+        <li>You can reset the app’s saved progress using the “Clear Saved Progress” option inside the app (if available).</li>
+        <li>You can manage ad personalization in your device settings and Google settings.</li>
+      </ul>
+
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated date.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy, contact us at:
+        <br>
+        <span class="mono">chalak.cva@gmail.com</span>
+      </p>
+
+      <p class="muted">
+        Tip: Replace <span class="mono">YOUR_EMAIL_HERE</span> with your real support email before publishing.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
